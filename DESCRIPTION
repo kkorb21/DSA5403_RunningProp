@@ -1,0 +1,18 @@
+Package: RunningProportion
+Type: Package
+Title: Running Proportion DSA-5403
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Kelsey", "Korb",
+      email = "kelsey.e.korb-1@ou.edu",
+      role = c("aut", "cre")
+    )
+  )
+Description: Random generation of series based on number of trials and probability.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.2
+Imports:
+  graphics
